@@ -1,4 +1,5 @@
 const {assert} = require("chai");
+const middle_point = require("./Find the in-between point - 6 kuy");
 
 describe("Find the in-between point", function(){
   it("Example Tests", function(){
